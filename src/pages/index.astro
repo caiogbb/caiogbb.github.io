@@ -1,3 +1,83 @@
 ---
-return Astro.redirect("/pt");
+import Layout from "../layouts/Layout.astro";
+import { profile, projectsPt, skillsPt } from "../data/profile";
 ---
+
+<Layout title="Caio Balieiro | Portfólio" lang="pt-BR" locale="pt" current="home">
+  <main>
+    <section class="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-2 lg:items-center">
+      <div>
+        <p class="mb-4 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-bold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
+          Cientista de Dados | IA | Estatística | MLOps
+        </p>
+
+        <h1 class="text-4xl font-black leading-tight md:text-6xl">
+          Transformando dados em decisões inteligentes
+        </h1>
+
+        <p class="mt-6 text-lg text-slate-600 dark:text-slate-300">
+          Sou Estatístico, Mestre em Estatística e doutorando pela UFAM. Atuo no desenvolvimento de soluções de Ciência de Dados, Inteligência Artificial, IA Generativa, séries temporais, visão computacional e produtos analíticos aplicados a problemas reais.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="/pt/projetos" class="btn-primary">Ver projetos</a>
+          <a href={profile.resumePt} class="btn-secondary">Baixar currículo</a>
+          <a href="/pt/contato" class="btn-secondary">Contato</a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <img src={profile.photo} alt="Foto de Caio Balieiro" class="h-80 w-80 rounded-full border-4 border-blue-600 object-cover shadow-2xl" />
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-6 py-10">
+      <div class="grid gap-6 md:grid-cols-4">
+        <div class="card"><strong class="text-3xl text-blue-600">+7</strong><p>Anos de experiência</p></div>
+        <div class="card"><strong class="text-3xl text-blue-600">14+</strong><p>Projetos selecionados</p></div>
+        <div class="card"><strong class="text-3xl text-blue-600">3</strong><p>Formações em Estatística</p></div>
+        <div class="card"><strong class="text-3xl text-blue-600">2</strong><p>Reconhecimentos</p></div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-3xl font-black">Áreas de atuação</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="card"><h3 class="text-xl font-bold">Machine Learning</h3><p class="mt-3 text-slate-600 dark:text-slate-300">Modelos de classificação, regressão, clusterização, recomendação, churn, fraude e séries temporais.</p></div>
+        <div class="card"><h3 class="text-xl font-bold">IA Generativa</h3><p class="mt-3 text-slate-600 dark:text-slate-300">LLMs, agentes de IA, RAG, LangChain, LangGraph, Gemini, Ollama e automação de processos.</p></div>
+        <div class="card"><h3 class="text-xl font-bold">MLOps e Cloud</h3><p class="mt-3 text-slate-600 dark:text-slate-300">APIs, MLflow, Airflow, Docker, GCP, AWS, BigQuery, Cloud Run e pipelines em produção.</p></div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-6 py-16">
+      <div class="flex items-center justify-between">
+        <h2 class="text-3xl font-black">Projetos em destaque</h2>
+        <a href="/pt/projetos" class="font-bold text-blue-600">Ver todos →</a>
+      </div>
+
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        {projectsPt.slice(0, 3).map((project) => (
+          <article class="card">
+            <p class="text-sm font-bold text-blue-600">{project.year}</p>
+            <h3 class="mt-2 text-xl font-bold">{project.title}</h3>
+            <p class="mt-3 text-slate-600 dark:text-slate-300">{project.summary}</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              {project.technologies.slice(0, 4).map((tech) => (
+                <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold dark:bg-slate-800">{tech}</span>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-3xl font-black">Tecnologias</h2>
+      <div class="mt-6 flex flex-wrap gap-3">
+        {skills.map((skill) => (
+          <span class="rounded-full border border-slate-300 px-4 py-2 text-sm font-bold dark:border-slate-700">{skill}</span>
+        ))}
+      </div>
+    </section>
+  </main>
+</Layout>
