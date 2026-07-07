@@ -244,10 +244,18 @@ export const projectsEn = [
   },
 ];
 
-export const skills = [
+export const skillsPt = [
   "Python", "R", "SQL", "Git", "GitLab", "Machine Learning", "Séries Temporais",
   "Análise de Sobrevivência", "LLMs", "RAG", "Gemini", "Ollama", "LangChain",
   "LangGraph", "Embeddings", "Milvus", "OCR", "Visão Computacional", "MLflow",
+  "Airflow", "FastAPI", "Docker", "GCP", "AWS", "BigQuery", "Cloud Run",
+  "Vertex AI", "Streamlit", "Power BI", "Looker Studio", "PostgreSQL"
+];
+
+export const skillsEn = [
+  "Python", "R", "SQL", "Git", "GitLab", "Machine Learning", "Time Series",
+  "Survival Analysis", "LLMs", "RAG", "Gemini", "Ollama", "LangChain",
+  "LangGraph", "Embeddings", "Milvus", "OCR", "Computer Vision", "MLflow",
   "Airflow", "FastAPI", "Docker", "GCP", "AWS", "BigQuery", "Cloud Run",
   "Vertex AI", "Streamlit", "Power BI", "Looker Studio", "PostgreSQL"
 ];

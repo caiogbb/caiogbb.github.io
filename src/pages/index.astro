@@ -42,10 +42,49 @@ import { profile, projectsPt, skillsPt } from "../data/profile";
 
     <section class="mx-auto max-w-7xl px-6 py-16">
       <h2 class="text-3xl font-black">Áreas de atuação</h2>
+
       <div class="mt-8 grid gap-6 md:grid-cols-3">
-        <div class="card"><h3 class="text-xl font-bold">Machine Learning</h3><p class="mt-3 text-slate-600 dark:text-slate-300">Modelos de classificação, regressão, clusterização, recomendação, churn, fraude e séries temporais.</p></div>
-        <div class="card"><h3 class="text-xl font-bold">IA Generativa</h3><p class="mt-3 text-slate-600 dark:text-slate-300">LLMs, agentes de IA, RAG, LangChain, LangGraph, Gemini, Ollama e automação de processos.</p></div>
-        <div class="card"><h3 class="text-xl font-bold">MLOps e Cloud</h3><p class="mt-3 text-slate-600 dark:text-slate-300">APIs, MLflow, Airflow, Docker, GCP, AWS, BigQuery, Cloud Run e pipelines em produção.</p></div>
+        <div class="card">
+          <h3 class="text-xl font-bold">Estatística</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">
+            Modelagem estatística, inferência, análise exploratória de dados e métodos quantitativos aplicados a problemas reais.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="text-xl font-bold">Análise de Sobrevivência</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">
+            Modelagem do tempo até eventos, predição de churn, retenção de clientes e análise temporal de comportamento.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="text-xl font-bold">Regressão</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">
+            Modelos lineares, modelos generalizados, regressão aplicada, interpretação de efeitos e apoio à tomada de decisão.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="text-xl font-bold">Inferência Bayesiana</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">
+            Modelagem probabilística, atualização de crenças, incerteza estatística e métodos Bayesianos aplicados.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="text-xl font-bold">Aprendizado de Máquinas</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">
+            Classificação, regressão, clusterização, sistemas de recomendação, detecção de anomalias, churn e fraude.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="text-xl font-bold">Deep Learning</h3>
+          <p class="mt-3 text-slate-600 dark:text-slate-300">
+            Redes neurais, visão computacional, modelos de linguagem, IA Generativa, OCR e soluções inteligentes em produção.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -74,7 +113,7 @@ import { profile, projectsPt, skillsPt } from "../data/profile";
     <section class="mx-auto max-w-7xl px-6 py-16">
       <h2 class="text-3xl font-black">Tecnologias</h2>
       <div class="mt-6 flex flex-wrap gap-3">
-        {skills.map((skill) => (
+        {skillsPt.map((skill) => (
           <span class="rounded-full border border-slate-300 px-4 py-2 text-sm font-bold dark:border-slate-700">{skill}</span>
         ))}
       </div>

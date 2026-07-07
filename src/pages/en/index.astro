@@ -1,6 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { profile, projectsEn, skills } from "../../data/profile";
+import { profile, projectsEn, skillsEn } from "../../data/profile";
 ---
 
 <Layout title="Caio Balieiro | Portfolio" lang="en" locale="en" current="home">
@@ -74,7 +74,7 @@ import { profile, projectsEn, skills } from "../../data/profile";
     <section class="mx-auto max-w-7xl px-6 py-16">
       <h2 class="text-3xl font-black">Technologies</h2>
       <div class="mt-6 flex flex-wrap gap-3">
-        {skills.map((skill) => (
+        {skillsEn.map((skill) => (
           <span class="rounded-full border border-slate-300 px-4 py-2 text-sm font-bold dark:border-slate-700">{skill}</span>
         ))}
       </div>
