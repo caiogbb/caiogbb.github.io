@@ -1,0 +1,28 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { profile, skills } from "../../data/profile";
+---
+
+<Layout title="Resume | Caio Balieiro" lang="en" locale="en" current="curriculo">
+  <main class="mx-auto max-w-5xl px-6 py-16">
+    <h1 class="text-4xl font-black">Resume</h1>
+    <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">
+      Download my English resume or access my professional profiles.
+    </p>
+
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a href={profile.resumeEn} class="btn-primary">Download resume EN</a>
+      <a href={profile.resumePt} class="btn-secondary">Baixar currículo PT</a>
+      <a href={profile.lattes} class="btn-secondary">Lattes CV</a>
+    </div>
+
+    <section class="mt-14">
+      <h2 class="text-3xl font-black">Technical skills</h2>
+      <div class="mt-6 flex flex-wrap gap-3">
+        {skills.map((skill) => (
+          <span class="rounded-full border border-slate-300 px-4 py-2 text-sm font-bold dark:border-slate-700">{skill}</span>
+        ))}
+      </div>
+    </section>
+  </main>
+</Layout>

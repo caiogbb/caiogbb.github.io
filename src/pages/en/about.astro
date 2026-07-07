@@ -1,0 +1,35 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { educationEn } from "../../data/profile";
+---
+
+<Layout title="About | Caio Balieiro" lang="en" locale="en" current="sobre">
+  <main class="mx-auto max-w-5xl px-6 py-16">
+    <h1 class="text-4xl font-black">About me</h1>
+
+    <div class="mt-8 space-y-6 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+      <p>
+        I am a Statistician, MSc in Statistics and PhD candidate at the Federal University of Amazonas. My background combines quantitative training, academic experience and practical work in Data Science and Artificial Intelligence projects.
+      </p>
+      <p>
+        I have worked on applied solutions for technology, manufacturing, marketing, digital products and applied research. My work ranges from statistical modeling to pipelines, APIs, intelligent agents, Machine Learning models and Generative AI solutions.
+      </p>
+      <p>
+        My interests include statistical reasoning, data architecture, predictive models, LLMs, computer vision, time series, MLOps and cloud deployment. My goal is to turn complex problems into useful, measurable and sustainable analytical products.
+      </p>
+    </div>
+
+    <section class="mt-14">
+      <h2 class="text-3xl font-black">Education</h2>
+      <div class="mt-6 grid gap-6">
+        {educationEn.map(([degree, institution, period]) => (
+          <div class="card">
+            <h3 class="text-xl font-bold">{degree}</h3>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">{institution}</p>
+            <p class="mt-1 font-bold text-blue-600">{period}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  </main>
+</Layout>

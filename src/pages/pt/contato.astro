@@ -1,0 +1,35 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { profile } from "../../data/profile";
+---
+
+<Layout title="Contato | Caio Balieiro" lang="pt-BR" locale="pt" current="contato">
+  <main class="mx-auto max-w-5xl px-6 py-16">
+    <h1 class="text-4xl font-black">Contato</h1>
+    <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">
+      Estou aberto a projetos, parcerias, consultorias, pesquisa aplicada e oportunidades em Ciência de Dados e Inteligência Artificial.
+    </p>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <a class="card" href={`mailto:${profile.email}`}>
+        <h2 class="text-xl font-bold">E-mail</h2>
+        <p class="mt-2 text-blue-600">{profile.email}</p>
+      </a>
+
+      <a class="card" href={profile.linkedin}>
+        <h2 class="text-xl font-bold">LinkedIn</h2>
+        <p class="mt-2 text-blue-600">caio-balieiro</p>
+      </a>
+
+      <a class="card" href={profile.github}>
+        <h2 class="text-xl font-bold">GitHub</h2>
+        <p class="mt-2 text-blue-600">caiogbb</p>
+      </a>
+
+      <div class="card">
+        <h2 class="text-xl font-bold">Localização</h2>
+        <p class="mt-2 text-slate-600 dark:text-slate-300">{profile.location}</p>
+      </div>
+    </div>
+  </main>
+</Layout>

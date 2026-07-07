@@ -1,0 +1,26 @@
+---
+import "../styles/global.css";
+import Navbar from "../components/Navbar.astro";
+
+const {
+  title = "Caio Balieiro",
+  lang = "pt-BR",
+  current = "home",
+  locale = "pt",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content="Portfólio profissional de Caio Balieiro, Cientista de Dados e especialista em Inteligência Artificial." />
+  </head>
+
+  <body class="bg-slate-50 text-slate-950 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+    <Navbar locale={locale} current={current} />
+    <slot />
+  </body>
+</html>

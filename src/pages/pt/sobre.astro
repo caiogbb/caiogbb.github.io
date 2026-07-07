@@ -1,0 +1,35 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { educationPt } from "../../data/profile";
+---
+
+<Layout title="Sobre | Caio Balieiro" lang="pt-BR" locale="pt" current="sobre">
+  <main class="mx-auto max-w-5xl px-6 py-16">
+    <h1 class="text-4xl font-black">Sobre mim</h1>
+
+    <div class="mt-8 space-y-6 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+      <p>
+        Sou Estatístico, Mestre em Estatística e doutorando pela Universidade Federal do Amazonas. Minha trajetória combina formação quantitativa, experiência acadêmica e atuação prática em projetos de Ciência de Dados e Inteligência Artificial.
+      </p>
+      <p>
+        Ao longo da minha carreira, trabalhei em soluções aplicadas para tecnologia, manufatura, marketing, produtos digitais e pesquisa aplicada. Minha atuação cobre desde exploração e modelagem estatística até construção de pipelines, APIs, agentes inteligentes, modelos de Machine Learning e soluções de IA Generativa.
+      </p>
+      <p>
+        Tenho interesse especial em problemas que exigem raciocínio estatístico, arquitetura de dados, modelos preditivos, LLMs, visão computacional, séries temporais, MLOps e implantação de soluções em nuvem. Meu objetivo é transformar problemas complexos em produtos analíticos úteis, mensuráveis e sustentáveis.
+      </p>
+    </div>
+
+    <section class="mt-14">
+      <h2 class="text-3xl font-black">Formação acadêmica</h2>
+      <div class="mt-6 grid gap-6">
+        {educationPt.map(([degree, institution, period]) => (
+          <div class="card">
+            <h3 class="text-xl font-bold">{degree}</h3>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">{institution}</p>
+            <p class="mt-1 font-bold text-blue-600">{period}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  </main>
+</Layout>
