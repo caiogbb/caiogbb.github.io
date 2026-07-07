@@ -1,46 +1,39 @@
-# Astro Starter Kit: Basics
+# Caio G. B. Balieiro — Personal Portfolio
 
-```sh
-npm create astro@latest -- --template basics
-```
+Personal portfolio website of **Caio G. B. Balieiro**, Data Scientist, AI Specialist, Statistician, MSc in Statistics and PhD Candidate.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## About
 
-## 🚀 Project Structure
+This website presents my professional background, selected projects, success cases, technical skills, academic education, contact information and downloadable resumes in Portuguese and English.
 
-Inside of your Astro project, you'll see the following folders and files:
+## Main Areas
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Survival Analysis
+- Recommendation Systems
+- Generative AI
+- Computer Vision
+- MLOps
+- Cloud Computing
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Website
 
-## 🧞 Commands
+- Portuguese: `/pt`
+- English: `/en`
 
-All commands are run from the root of the project, from a terminal:
+## Tech Stack
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+- Astro
+- Tailwind CSS
+- TypeScript
+- GitHub Pages
+- GitHub Actions
 
-## 👀 Want to learn more?
+## Local Development
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```bash
+npm install
+npm run dev
